@@ -23,7 +23,6 @@ Edit config.json file
 **csv_file**: `Path to the applications.csv file where all the applications are listed`
 
 **outpu_csv**: `Path to the .csv file which has results id for each app`
-
 **output_parent_folder**: `Path to the directory where all the apps’ results are exported`
 
 ### Run Python Script:
