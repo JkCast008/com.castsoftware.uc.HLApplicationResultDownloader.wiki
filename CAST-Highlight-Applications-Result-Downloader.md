@@ -5,7 +5,7 @@ CAST Highlight Results Downloader
 Prerequisites:
 1.	Python: Version 3.6+ is required.
 2.	pip: Install required Python packages. Run below CLI command.
--	pip install requests pandas
+            -pip install requests pandas
 3.	Excel: Required to read applications name from CSV.
 4.	API Key: Highlight API token
 
