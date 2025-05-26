@@ -1,6 +1,5 @@
 ## Welcome to the Highlight Application CSV Downloader wiki!
 
-### Highlight Application CSV Downloader
 This extension is used to download application result CSVs from CAST Highlight by providing a list of application names in a CSV file. An example applications.csv is included in the extension.
 
 ### Prerequisites
