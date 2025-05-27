@@ -1,6 +1,11 @@
-## Welcome to the Highlight Application CSV Downloader wiki!
+## Welcome to the Highlight Application Scan CSV Downloader wiki!
 
-This extension is used to download application result CSVs from CAST Highlight by providing a list of application names in a CSV file. An example applications.csv is included in the extension.
+This extension is used to download application scan result CSVs from CAST Highlight by providing a list of application names in a CSV file. An example applications.csv is included in the extension.
+
+### Key Benefits:
+* Download CSV results in bulk across multiple applications.
+* Simplifies HL application maintenance and backup processes.
+* Saves time by eliminating the need to export results individually.
 
 ### Prerequisites
 * **Python**: Version 3.6 or later is required.
